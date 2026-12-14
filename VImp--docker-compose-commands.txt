@@ -1,0 +1,17 @@
+------------------------------------------------------------------------
+Start all containers / services mentioned in the Docker Compose file
+------------------------------------------------------------------------
+
+docker-compose up
+-d : Start in detached mode
+--build : Force Docker Compose to re-evaluate / rebuild all images (otherwise, it only
+does that if an image is missing)
+
+
+------------------------------------------------------------------------
+Stop and remove all containers / services
+------------------------------------------------------------------------
+
+docker-compose down
+-v : Remove all Volumes used for the Containers - otherwise they stay around, even if
+the Containers are removed
